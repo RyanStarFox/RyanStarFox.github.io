@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>https://blog.ryanstarfox.top/useful_links/index.html</loc>
+    <loc>https://blog.ryanstarfox.top/useful_links/</loc>
     
     <lastmod>2026-09-12</lastmod>
     
@@ -20,7 +20,7 @@
   </url>
   
   <url>
-    <loc>https://blog.ryanstarfox.top/websites/index.html</loc>
+    <loc>https://blog.ryanstarfox.top/websites/</loc>
     
     <lastmod>2026-09-10</lastmod>
     
@@ -29,7 +29,7 @@
   </url>
   
   <url>
-    <loc>https://blog.ryanstarfox.top/about/index.html</loc>
+    <loc>https://blog.ryanstarfox.top/about/</loc>
     
     <lastmod>2026-09-10</lastmod>
     
@@ -472,7 +472,7 @@
 
   <url>
     <loc>https://blog.ryanstarfox.top/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-11-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -480,30 +480,4 @@
   
 
   
-  <!-- websites hub entries -->
-  <url>
-    <loc>https://lib.ryanstarfox.top</loc>
-    <lastmod>2026-10-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://cube.ryanstarfox.top</loc>
-    <lastmod>2026-10-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://greasyfork.org/zh-CN/users/1576070-ryanstarfox</loc>
-    <lastmod>2026-10-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://tri.ryanstarfox.top</loc>
-    <lastmod>2026-10-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <!-- /websites hub entries -->
 </urlset>
