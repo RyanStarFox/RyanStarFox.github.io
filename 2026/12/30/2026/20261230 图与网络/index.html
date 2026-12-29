@@ -16,12 +16,12 @@
 <meta name="full-screen" content="yes">
 <meta name="theme-color" content="#317EFB" />
 <meta content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=0" name="viewport">
-<meta name="description" content="第 1 题（Mantel 定理） 题目：证明：设 是一个有 个顶点的简单无向图。若 不含三角形，则 最多有 条边，即： 当 为偶数时， 最多有 条边； 当 为奇数时， 最多有 条边。 证明：对顶点数 作数学归纳法（步长为 2）。 基础情形： 时，边数为 ； 时，边数最多为 。 归纳步骤：设 ，假设结论对所有">
+<meta name="description" content="第 1 题（Mantel 定理）题目：证明：设 是一个有 个顶点的简单无向图。若 不含三角形，则 最多有 条边，即： 当 为偶数时， 最多有 条边； 当 为奇数时， 最多有 条边。 证明：对顶点数 作数学归纳法（步长为 2）。 基础情形： 时，边数为 ； 时，边数最多为 。 归纳步骤：设 ，假设结论对所有">
 <meta property="og:type" content="article">
 <meta property="og:title" content="图与网络考试回忆">
 <meta property="og:url" content="https://blog.ryanstarfox.top/2026/12/30/2026/20261230%20%E5%9B%BE%E4%B8%8E%E7%BD%91%E7%BB%9C/">
 <meta property="og:site_name" content="RyanStarFox&#39;s Blog">
-<meta property="og:description" content="第 1 题（Mantel 定理） 题目：证明：设 是一个有 个顶点的简单无向图。若 不含三角形，则 最多有 条边，即： 当 为偶数时， 最多有 条边； 当 为奇数时， 最多有 条边。 证明：对顶点数 作数学归纳法（步长为 2）。 基础情形： 时，边数为 ； 时，边数最多为 。 归纳步骤：设 ，假设结论对所有">
+<meta property="og:description" content="第 1 题（Mantel 定理）题目：证明：设 是一个有 个顶点的简单无向图。若 不含三角形，则 最多有 条边，即： 当 为偶数时， 最多有 条边； 当 为奇数时， 最多有 条边。 证明：对顶点数 作数学归纳法（步长为 2）。 基础情形： 时，边数为 ； 时，边数最多为 。 归纳步骤：设 ，假设结论对所有">
 <meta property="og:locale">
 <meta property="article:published_time" content="2026-12-29T17:28:00.000Z">
 <meta property="article:modified_time" content="2026-12-29T17:28:00.000Z">
@@ -507,32 +507,30 @@
     <article id="article-container" class="trm-publication">
     
         <div class="post-body-zh i18n-zh">
-            <h2 id="第-1-题（Mantel-定理）">第 1 题（Mantel 定理）</h2>
-<p><strong>题目</strong>：证明：设 $G$ 是一个有 $n$ 个顶点的简单无向图。若 $G$ 不含三角形，则 $G$ 最多有 $\lfloor n^2/4 \rfloor$ 条边，即：</p>
+            <h2 id="第-1-题（Mantel-定理）"><a href="#第-1-题（Mantel-定理）" class="headerlink" title="第 1 题（Mantel 定理）"></a>第 1 题（Mantel 定理）</h2><p><strong>题目</strong>：证明：设 $G$ 是一个有 $n$ 个顶点的简单无向图。若 $G$ 不含三角形，则 $G$ 最多有 $\lfloor n^2&#x2F;4 \rfloor$ 条边，即：</p>
 <ul>
-<li>当 $n$ 为偶数时，$G$ 最多有 $n^2/4$ 条边；</li>
-<li>当 $n$ 为奇数时，$G$ 最多有 $(n^2-1)/4$ 条边。</li>
+<li>当 $n$ 为偶数时，$G$ 最多有 $n^2&#x2F;4$ 条边；</li>
+<li>当 $n$ 为奇数时，$G$ 最多有 $(n^2-1)&#x2F;4$ 条边。</li>
 </ul>
 <p><strong>证明</strong>：对顶点数 $n$ 作数学归纳法（步长为 2）。</p>
 <p><strong>基础情形</strong>：</p>
 <ul>
-<li>$n = 1$ 时，边数为 $0 = \lfloor 1^2/4 \rfloor$；</li>
-<li>$n = 2$ 时，边数最多为 $1 = \lfloor 2^2/4 \rfloor$。</li>
+<li>$n &#x3D; 1$ 时，边数为 $0 &#x3D; \lfloor 1^2&#x2F;4 \rfloor$；</li>
+<li>$n &#x3D; 2$ 时，边数最多为 $1 &#x3D; \lfloor 2^2&#x2F;4 \rfloor$。</li>
 </ul>
 <p><strong>归纳步骤</strong>：设 $n \ge 3$，假设结论对所有 $n - 2$ 个顶点的无三角形图成立。</p>
 <ul>
 <li>若 $G$ 没有边，结论显然成立。</li>
-<li>若 $G$ 至少有一条边 $uv$，由于 $G$ 不含三角形，$u$ 和 $v$ 没有公共邻点，即 $N(u) \cap N(v) = \emptyset$。因此：</li>
+<li>若 $G$ 至少有一条边 $uv$，由于 $G$ 不含三角形，$u$ 和 $v$ 没有公共邻点，即 $N(u) \cap N(v) &#x3D; \emptyset$。因此：</li>
 </ul>
 <p>$$d(u) + d(v) \le n$$</p>
 <ul>
-<li>从 $G$ 中删去顶点 $u, v$ 及其关联的所有边，得到的子图 $G' = G - \lbrace u, v\rbrace $ 有 $n - 2$ 个顶点且仍不含三角形。删去的边数为 $d(u) + d(v) - 1 \le n - 1$（边 $uv$ 被重复计了一次）。</li>
-<li>由归纳假设，$|E(G')| \le \lfloor (n - 2)^2 / 4 \rfloor$，因此：</li>
+<li>从 $G$ 中删去顶点 $u, v$ 及其关联的所有边，得到的子图 $G’ &#x3D; G - \lbrace u, v\rbrace $ 有 $n - 2$ 个顶点且仍不含三角形。删去的边数为 $d(u) + d(v) - 1 \le n - 1$（边 $uv$ 被重复计了一次）。</li>
+<li>由归纳假设，$|E(G’)| \le \lfloor (n - 2)^2 &#x2F; 4 \rfloor$，因此：</li>
 </ul>
-<p>$$|E(G)| \le \left\lfloor \frac{(n - 2)^2}{4} \right\rfloor + (n - 1) = \left\lfloor \frac{n^2 - 4n + 4 + 4n - 4}{4} \right\rfloor = \left\lfloor \frac{n^2}{4} \right\rfloor$$</p>
-<p>等号在完全二部图 $K_{\lfloor n/2 \rfloor, \lceil n/2 \rceil}$ 时取到。 $\square$</p>
-<h2 id="第-2-题（生成树计数）">第 2 题（生成树计数）</h2>
-<p><strong>题目</strong>：</p>
+<p>$$|E(G)| \le \left\lfloor \frac{(n - 2)^2}{4} \right\rfloor + (n - 1) &#x3D; \left\lfloor \frac{n^2 - 4n + 4 + 4n - 4}{4} \right\rfloor &#x3D; \left\lfloor \frac{n^2}{4} \right\rfloor$$</p>
+<p>等号在完全二部图 $K_{\lfloor n&#x2F;2 \rfloor, \lceil n&#x2F;2 \rceil}$ 时取到。 $\square$</p>
+<h2 id="第-2-题（生成树计数）"><a href="#第-2-题（生成树计数）" class="headerlink" title="第 2 题（生成树计数）"></a>第 2 题（生成树计数）</h2><p><strong>题目</strong>：</p>
 <ol>
 <li>完全图 $K_n$ 一共有多少棵生成树（Spanning tree）？（只需写出答案，不需要写过程。）</li>
 <li>从 $K_n$ 中删去一条边 $e$，得到 $K_n - e$。$K_n - e$ 有多少棵生成树？</li>
@@ -547,109 +545,97 @@
 </ol>
 <ul>
 <li>$K_n$ 共有 $n^{n-2}$ 棵生成树，每棵生成树恰好有 $n - 1$ 条边，故所有生成树的边数总和为 $(n - 1)n^{n-2}$。</li>
-<li>$K_n$ 共有 $\binom{n}{2} = \frac{n(n - 1)}{2}$ 条边。由完全图的对称性，每条边出现在生成树中的次数相同，因此包含边 $e$ 的生成树数目为：</li>
+<li>$K_n$ 共有 $\binom{n}{2} &#x3D; \frac{n(n - 1)}{2}$ 条边。由完全图的对称性，每条边出现在生成树中的次数相同，因此包含边 $e$ 的生成树数目为：</li>
 </ul>
-<p>$$\frac{(n - 1)n^{n-2}}{\binom{n}{2}} = \frac{(n - 1)n^{n-2}}{\frac{n(n - 1)}{2}} = 2n^{n-3}$$</p>
+<p>$$\frac{(n - 1)n^{n-2}}{\binom{n}{2}} &#x3D; \frac{(n - 1)n^{n-2}}{\frac{n(n - 1)}{2}} &#x3D; 2n^{n-3}$$</p>
 <ul>
 <li>删去边 $e$ 后，$K_n - e$ 的生成树即 $K_n$ 中不含边 $e$ 的生成树，其数目为：</li>
 </ul>
-<p>$$n^{n-2} - 2n^{n-3} = (n - 2)n^{n-3} \quad (n \ge 2)$$</p>
-<h2 id="第-3-题（Hall-定理与完美匹配）">第 3 题（Hall 定理与完美匹配）</h2>
-<p><strong>题目</strong>：</p>
+<p>$$n^{n-2} - 2n^{n-3} &#x3D; (n - 2)n^{n-3} \quad (n \ge 2)$$</p>
+<h2 id="第-3-题（Hall-定理与完美匹配）"><a href="#第-3-题（Hall-定理与完美匹配）" class="headerlink" title="第 3 题（Hall 定理与完美匹配）"></a>第 3 题（Hall 定理与完美匹配）</h2><p><strong>题目</strong>：</p>
 <ol>
 <li>简述 Hall 条件（Hall 婚姻定理）。</li>
-<li>设二部图 $G = (A, B; E)$ 满足 $|A| = |B| = n$。若对任意满足 $1 \le |S| \le \lceil n/2 \rceil - 1$ 的子集 $S \subseteq A$ 都有 $|N(S)| &gt; |S|$，且对任意满足 $1 \le |T| \le \lceil n/2 \rceil - 1$ 的子集 $T \subseteq B$ 都有 $|N(T)| &gt; |T|$，证明 $G$ 存在完美匹配。（当 $n$ 为偶数时，$\lceil n/2 \rceil - 1 = n/2 - 1$。）</li>
+<li>设二部图 $G &#x3D; (A, B; E)$ 满足 $|A| &#x3D; |B| &#x3D; n$。若对任意满足 $1 \le |S| \le \lceil n&#x2F;2 \rceil - 1$ 的子集 $S \subseteq A$ 都有 $|N(S)| &gt; |S|$，且对任意满足 $1 \le |T| \le \lceil n&#x2F;2 \rceil - 1$ 的子集 $T \subseteq B$ 都有 $|N(T)| &gt; |T|$，证明 $G$ 存在完美匹配。（当 $n$ 为偶数时，$\lceil n&#x2F;2 \rceil - 1 &#x3D; n&#x2F;2 - 1$。）</li>
 </ol>
 <blockquote>
-<p>注：如果原题写的是 $|S| \le n/2 - 1$，在 $n$ 为偶数时与 $\lceil n/2 \rceil - 1$ 完全一致；$n$ 为奇数时需取到 $\lfloor (n - 1)/2 \rfloor = \lceil n/2 \rceil - 1$ 才能对所有 $n$ 成立（否则 $n = 5$ 时，由 $K_{3,2}$ 与 $K_{2,3}$ 的不交并（两侧各 5 个顶点）可得反例）。</p>
+<p>注：如果原题写的是 $|S| \le n&#x2F;2 - 1$，在 $n$ 为偶数时与 $\lceil n&#x2F;2 \rceil - 1$ 完全一致；$n$ 为奇数时需取到 $\lfloor (n - 1)&#x2F;2 \rfloor &#x3D; \lceil n&#x2F;2 \rceil - 1$ 才能对所有 $n$ 成立（否则 $n &#x3D; 5$ 时，由 $K_{3,2}$ 与 $K_{2,3}$ 的不交并（两侧各 5 个顶点）可得反例）。</p>
 </blockquote>
 <p><strong>解答</strong>：</p>
 <ol>
-<li>
-<p><strong>Hall 定理</strong>：设 $G = (A, B; E)$ 为二部图，则 $G$ 存在覆盖 $A$ 的匹配，当且仅当对任意子集 $S \subseteq A$，都有 $|N(S)| \ge |S|$（其中 $N(S)$ 表示 $S$ 在 $B$ 中的邻点集）。当 $|A| = |B|$ 时，覆盖 $A$ 的匹配即为完美匹配。</p>
+<li><p><strong>Hall 定理</strong>：设 $G &#x3D; (A, B; E)$ 为二部图，则 $G$ 存在覆盖 $A$ 的匹配，当且仅当对任意子集 $S \subseteq A$，都有 $|N(S)| \ge |S|$（其中 $N(S)$ 表示 $S$ 在 $B$ 中的邻点集）。当 $|A| &#x3D; |B|$ 时，覆盖 $A$ 的匹配即为完美匹配。</p>
 </li>
-<li>
-<p><strong>证明</strong>：令 $k = \lceil n/2 \rceil - 1 = \lfloor (n - 1)/2 \rfloor$，只需验证对任意非空 $S \subseteq A$ 均满足 Hall 条件 $|N(S)| \ge |S|$：</p>
+<li><p><strong>证明</strong>：令 $k &#x3D; \lceil n&#x2F;2 \rceil - 1 &#x3D; \lfloor (n - 1)&#x2F;2 \rfloor$，只需验证对任意非空 $S \subseteq A$ 均满足 Hall 条件 $|N(S)| \ge |S|$：</p>
 </li>
 </ol>
 <ul>
 <li><strong>情形 1（$1 \le |S| \le k$）</strong>：由已知直接得 $|N(S)| &gt; |S|$，满足 $|N(S)| \ge |S|$。</li>
-<li><strong>情形 2（$|S| = k + 1 = \lceil n/2 \rceil$）</strong>：任取真子集 $S' \subset S$ 使 $|S'| = k$，由已知得：</li>
+<li><strong>情形 2（$|S| &#x3D; k + 1 &#x3D; \lceil n&#x2F;2 \rceil$）</strong>：任取真子集 $S’ \subset S$ 使 $|S’| &#x3D; k$，由已知得：</li>
 </ul>
-<p>$$|N(S)| \ge |N(S')| \ge |S'| + 1 = k + 1 = |S|$$</p>
+<p>$$|N(S)| \ge |N(S’)| \ge |S’| + 1 &#x3D; k + 1 &#x3D; |S|$$</p>
 <ul>
-<li><strong>情形 3（$k + 2 \le |S| \le n - 1$）</strong>：用反证法。假设 $|N(S)| \le |S| - 1$，令 $m = n - |S|$。
-<ul>
-<li>因为 $|S| \ge \lceil n/2 \rceil + 1$，所以：</li>
+<li><strong>情形 3（$k + 2 \le |S| \le n - 1$）</strong>：用反证法。假设 $|N(S)| \le |S| - 1$，令 $m &#x3D; n - |S|$。<ul>
+<li>因为 $|S| \ge \lceil n&#x2F;2 \rceil + 1$，所以：</li>
 </ul>
 </li>
 </ul>
-<p>$$1 \le m = n - |S| \le n - \lceil n/2 \rceil - 1 = \lfloor n/2 \rfloor - 1 \le k$$</p>
+<p>$$1 \le m &#x3D; n - |S| \le n - \lceil n&#x2F;2 \rceil - 1 &#x3D; \lfloor n&#x2F;2 \rfloor - 1 \le k$$</p>
 <ul>
-<li>另一方面，$|B \setminus N(S)| = n - |N(S)| \ge n - |S| + 1 = m + 1 &gt; m$。</li>
-<li>因此可在 $B \setminus N(S)$ 中任取子集 $T$ 使 $|T| = m$。因 $1 \le |T| \le k$，由已知得 $|N(T)| &gt; |T| = m$。</li>
-<li>但 $T \subseteq B \setminus N(S)$ 说明 $T$ 与 $S$ 之间没有边，故 $N(T) \subseteq A \setminus S$，从而 $|N(T)| \le |A \setminus S| = n - |S| = m$，矛盾！故必有 $|N(S)| \ge |S|$。</li>
-<li><strong>情形 4（$|S| = n$，即 $S = A$）</strong>：对任意 $b \in B$，取 $T = \lbrace b\rbrace $（$|T| = 1 \le k$），由已知 $|N(\lbrace b\rbrace )| &gt; 1$，故每个 $b \in B$ 至少与 $A$ 中一个顶点相邻，因此 $N(A) = B$，$|N(A)| = n = |A|$。</li>
+<li>另一方面，$|B \setminus N(S)| &#x3D; n - |N(S)| \ge n - |S| + 1 &#x3D; m + 1 &gt; m$。</li>
+<li>因此可在 $B \setminus N(S)$ 中任取子集 $T$ 使 $|T| &#x3D; m$。因 $1 \le |T| \le k$，由已知得 $|N(T)| &gt; |T| &#x3D; m$。</li>
+<li>但 $T \subseteq B \setminus N(S)$ 说明 $T$ 与 $S$ 之间没有边，故 $N(T) \subseteq A \setminus S$，从而 $|N(T)| \le |A \setminus S| &#x3D; n - |S| &#x3D; m$，矛盾！故必有 $|N(S)| \ge |S|$。</li>
+<li><strong>情形 4（$|S| &#x3D; n$，即 $S &#x3D; A$）</strong>：对任意 $b \in B$，取 $T &#x3D; \lbrace b\rbrace $（$|T| &#x3D; 1 \le k$），由已知 $|N(\lbrace b\rbrace )| &gt; 1$，故每个 $b \in B$ 至少与 $A$ 中一个顶点相邻，因此 $N(A) &#x3D; B$，$|N(A)| &#x3D; n &#x3D; |A|$。</li>
 </ul>
 <p>综上，对所有 $S \subseteq A$ 均有 $|N(S)| \ge |S|$，由 Hall 定理，$G$ 存在完美匹配。 $\square$</p>
-<h2 id="第-4-题（多色-Ramsey-数界）">第 4 题（多色 Ramsey 数界）</h2>
-<p><strong>题目</strong>：设 $R_r(3) = R(\underbrace{3, 3, \dots, 3}_{r})$ 表示最小的正整数 $N$，使得对完全图 $K_N$ 的边进行任意 $r$-染色，都必然存在一个单色三角形。证明：</p>
+<h2 id="第-4-题（多色-Ramsey-数界）"><a href="#第-4-题（多色-Ramsey-数界）" class="headerlink" title="第 4 题（多色 Ramsey 数界）"></a>第 4 题（多色 Ramsey 数界）</h2><p><strong>题目</strong>：设 $R_r(3) &#x3D; R(\underbrace{3, 3, \dots, 3}_{r})$ 表示最小的正整数 $N$，使得对完全图 $K_N$ 的边进行任意 $r$-染色，都必然存在一个单色三角形。证明：</p>
 <p>$$2^r &lt; R_r(3) \le 3 \cdot r!$$</p>
 <p><strong>证明</strong>：</p>
-<h3 id="1-下界证明：-2-r-R-r-3-（即-R-r-3-ge-2-r-1-）">1. 下界证明：$2^r &lt; R_r(3)$（即 $R_r(3) \ge 2^r + 1$）</h3>
-<p>构造 $K_{2^r}$ 的一个不含单色三角形的 $r$-边染色：</p>
+<h3 id="1-下界证明：-2-r-R-r-3-（即-R-r-3-ge-2-r-1-）"><a href="#1-下界证明：-2-r-R-r-3-（即-R-r-3-ge-2-r-1-）" class="headerlink" title="1. 下界证明：$2^r &lt; R_r(3)$（即 $R_r(3) \ge 2^r + 1$）"></a>1. 下界证明：$2^r &lt; R_r(3)$（即 $R_r(3) \ge 2^r + 1$）</h3><p>构造 $K_{2^r}$ 的一个不含单色三角形的 $r$-边染色：</p>
 <ul>
 <li>将 $K_{2^r}$ 的 $2^r$ 个顶点与所有长度为 $r$ 的二进制串 $\lbrace 0, 1\rbrace ^r$ 一一对应。</li>
 <li>对任意两个不同的顶点 $u, v$，它们对应的二进制串至少在某一位上不同，将边 $uv$ 染成它们<strong>第一个不同位</strong>的下标 $i \in \lbrace 1, 2, \dots, r\rbrace $。</li>
 <li>若存在颜色为 $i$ 的单色三角形 $u, v, w$，则 $u, v, w$ 在第 $i$ 位上必须两两不同；但第 $i$ 位只有 $0$ 和 $1$ 两种取值，由抽屉原理矛盾。</li>
 </ul>
 <p>因此 $K_{2^r}$ 存在不含单色三角形的 $r$-边染色，故 $R_r(3) &gt; 2^r$。</p>
-<h3 id="2-上界证明：-R-r-3-le-3-cdot-r">2. 上界证明：$R_r(3) \le 3 \cdot r!$</h3>
-<p>记 $f(r) = R_r(3)$。</p>
+<h3 id="2-上界证明：-R-r-3-le-3-cdot-r"><a href="#2-上界证明：-R-r-3-le-3-cdot-r" class="headerlink" title="2. 上界证明：$R_r(3) \le 3 \cdot r!$"></a>2. 上界证明：$R_r(3) \le 3 \cdot r!$</h3><p>记 $f(r) &#x3D; R_r(3)$。</p>
 <p><strong>第一步（递推不等式）</strong>：证明对 $r \ge 2$ 有 $f(r) \le r(f(r - 1) - 1) + 2$。</p>
 <ul>
-<li>令 $N = r(f(r - 1) - 1) + 2$，考虑 $K_N$ 的任意 $r$-边染色。</li>
-<li>任取一顶点 $v$，它关联 $N - 1 = r(f(r - 1) - 1) + 1$ 条边。由抽屉原理，至少有某种颜色（不妨设为颜色 $r$）关联了至少 $f(r - 1)$ 条边。设这些边连向顶点集 $U$（$|U| = f(r - 1)$）。</li>
+<li>令 $N &#x3D; r(f(r - 1) - 1) + 2$，考虑 $K_N$ 的任意 $r$-边染色。</li>
+<li>任取一顶点 $v$，它关联 $N - 1 &#x3D; r(f(r - 1) - 1) + 1$ 条边。由抽屉原理，至少有某种颜色（不妨设为颜色 $r$）关联了至少 $f(r - 1)$ 条边。设这些边连向顶点集 $U$（$|U| &#x3D; f(r - 1)$）。</li>
 <li>若 $U$ 内部存在颜色 $r$ 的边 $uw$，则 $v, u, w$ 构成颜色 $r$ 的单色三角形；</li>
 <li>否则，$U$ 内部所有边只用到其余 $r - 1$ 种颜色，由 $f(r - 1)$ 的定义，$U$ 内部必存在单色三角形。</li>
-<li>故 $f(r) \le r(f(r - 1) - 1) + 2 = r \cdot f(r - 1) - r + 2$。</li>
+<li>故 $f(r) \le r(f(r - 1) - 1) + 2 &#x3D; r \cdot f(r - 1) - r + 2$。</li>
 </ul>
 <p><strong>第二步（数学归纳法）</strong>：</p>
 <ul>
-<li>当 $r = 1$ 时，$f(1) = 3 \le 3 \cdot 1! = 3$，成立。</li>
+<li>当 $r &#x3D; 1$ 时，$f(1) &#x3D; 3 \le 3 \cdot 1! &#x3D; 3$，成立。</li>
 <li>设 $r \ge 2$ 且 $f(r - 1) \le 3(r - 1)!$，则：</li>
 </ul>
-<p>$$f(r) \le r \cdot f(r - 1) - r + 2 \le 3r(r - 1)! - (r - 2) = 3 \cdot r! - (r - 2) \le 3 \cdot r!$$</p>
+<p>$$f(r) \le r \cdot f(r - 1) - r + 2 \le 3r(r - 1)! - (r - 2) &#x3D; 3 \cdot r! - (r - 2) \le 3 \cdot r!$$</p>
 <p>综上，$2^r &lt; R_r(3) \le 3 \cdot r!$。 $\square$</p>
-<h2 id="第-5-题（平面图与五色定理）">第 5 题（平面图与五色定理）</h2>
-<p><strong>题目</strong>：</p>
+<h2 id="第-5-题（平面图与五色定理）"><a href="#第-5-题（平面图与五色定理）" class="headerlink" title="第 5 题（平面图与五色定理）"></a>第 5 题（平面图与五色定理）</h2><p><strong>题目</strong>：</p>
 <ol>
 <li>证明：对任意简单平面图 $G$，其最小度 $\delta(G) \le 5$。</li>
 <li>证明五色定理：任意简单平面图都可进行正常的 $5$-顶点着色，即 $\chi(G) \le 5$。</li>
 </ol>
 <p><strong>证明</strong>：</p>
-<h3 id="1-证明-delta-G-le-5">1. 证明 $\delta(G) \le 5$</h3>
-<p>设 $G$ 有 $n$ 个顶点、$m$ 条边。</p>
+<h3 id="1-证明-delta-G-le-5"><a href="#1-证明-delta-G-le-5" class="headerlink" title="1. 证明 $\delta(G) \le 5$"></a>1. 证明 $\delta(G) \le 5$</h3><p>设 $G$ 有 $n$ 个顶点、$m$ 条边。</p>
 <ul>
 <li>若 $n \le 2$，显然 $\delta(G) \le n - 1 \le 1 \le 5$。</li>
-<li>若 $n \ge 3$，由平面图的欧拉公式推论，简单平面图满足 $m \le 3n - 6$（对各连通分支分别应用欧拉公式 $n_i - m_i + f_i = 2$ 与 $2m_i \ge 3f_i$ 亦可推得总边数 $m \le 3n - 6$）。</li>
+<li>若 $n \ge 3$，由平面图的欧拉公式推论，简单平面图满足 $m \le 3n - 6$（对各连通分支分别应用欧拉公式 $n_i - m_i + f_i &#x3D; 2$ 与 $2m_i \ge 3f_i$ 亦可推得总边数 $m \le 3n - 6$）。</li>
 <li>由握手定理：</li>
 </ul>
-<p>$$\sum_{v \in V(G)} d(v) = 2m \le 6n - 12 &lt; 6n$$</p>
+<p>$$\sum_{v \in V(G)} d(v) &#x3D; 2m \le 6n - 12 &lt; 6n$$</p>
 <ul>
-<li>因此平均度 $\bar{d}(G) = \frac{2m}{n} &lt; 6$，故必存在顶点 $v$ 满足 $d(v) \le 5$，即 $\delta(G) \le 5$。 $\square$</li>
+<li>因此平均度 $\bar{d}(G) &#x3D; \frac{2m}{n} &lt; 6$，故必存在顶点 $v$ 满足 $d(v) \le 5$，即 $\delta(G) \le 5$。 $\square$</li>
 </ul>
-<h3 id="2-证明五色定理（-chi-G-le-5-）">2. 证明五色定理（$\chi(G) \le 5$）</h3>
-<p>对顶点数 $n$ 作数学归纳法。</p>
+<h3 id="2-证明五色定理（-chi-G-le-5-）"><a href="#2-证明五色定理（-chi-G-le-5-）" class="headerlink" title="2. 证明五色定理（$\chi(G) \le 5$）"></a>2. 证明五色定理（$\chi(G) \le 5$）</h3><p>对顶点数 $n$ 作数学归纳法。</p>
 <ul>
 <li><strong>基础情形</strong>：当 $n \le 5$ 时，直接给每个顶点分配不同颜色即可，结论成立。</li>
-<li><strong>归纳步骤</strong>：设 $n \ge 6$，假设所有 $n - 1$ 个顶点的简单平面图都可 $5$-着色。
-<ul>
+<li><strong>归纳步骤</strong>：设 $n \ge 6$，假设所有 $n - 1$ 个顶点的简单平面图都可 $5$-着色。<ul>
 <li>固定 $G$ 的一个平面嵌入。由第一问，存在顶点 $v \in V(G)$ 满足 $d(v) \le 5$。</li>
 <li>由归纳假设，$G - v$ 存在一个正常 $5$-着色 $c$（颜色集为 $\lbrace 1, 2, 3, 4, 5\rbrace $）。</li>
 <li><strong>情形 1</strong>：若 $v$ 的所有邻点一共使用了不超过 4 种颜色（含 $d(v) \le 4$ 的情况），则将未使用的颜色赋给 $v$ 即可得到 $G$ 的 $5$-着色。</li>
-<li><strong>情形 2</strong>：若 $d(v) = 5$，且其 5 个邻点按顺时针顺序依次为 $v_1, v_2, v_3, v_4, v_5$，颜色依次为 $1, 2, 3, 4, 5$。
-<ul>
+<li><strong>情形 2</strong>：若 $d(v) &#x3D; 5$，且其 5 个邻点按顺时针顺序依次为 $v_1, v_2, v_3, v_4, v_5$，颜色依次为 $1, 2, 3, 4, 5$。<ul>
 <li>考虑 $G - v$ 中由颜色为 $1$ 和 $3$ 的所有顶点导出的子图 $H_{1,3}$。</li>
 <li><strong>子情形 2a</strong>：若 $v_1$ 与 $v_3$ 不在 $H_{1,3}$ 的同一连通分支中，则将 $v_1$ 所在连通分支中所有顶点的颜色 $1$ 和 $3$ 互换（Kempe 链换色）。互换后仍是 $G - v$ 的合法 $5$-着色，且 $v_1$ 变为颜色 $3$，从而 $v$ 的邻点不再使用颜色 $1$，给 $v$ 染颜色 $1$ 即可。</li>
 <li><strong>子情形 2b</strong>：若 $v_1$ 与 $v_3$ 在 $H_{1,3}$ 的同一连通分支中，则存在一条颜色 $1, 3$ 交替的路径 $P$ 连接 $v_1$ 与 $v_3$。路径 $P$ 与边 $vv_1, vv_3$ 构成一条简单闭曲线 $C$。由于 $v_1, v_2, v_3, v_4, v_5$ 按顺时针排列，由 Jordan 曲线定理，$v_2$ 与 $v_4$ 分别位于 $C$ 的内部和外部。</li>
@@ -663,39 +649,37 @@
 
         </div>
         <div class="post-body-en i18n-en">
-            <h2 id="Question-1-Mantel-s-Theorem">Question 1 (Mantel's Theorem)</h2>
-<p><strong>Problem</strong>: Prove that for a simple undirected graph $G$ with $n$ vertices, if $G$ contains no triangles, then $G$ has at most $\lfloor n^2/4 \rfloor$ edges, i.e.:</p>
+            <h2 id="Question-1-Mantel’s-Theorem"><a href="#Question-1-Mantel’s-Theorem" class="headerlink" title="Question 1 (Mantel’s Theorem)"></a>Question 1 (Mantel’s Theorem)</h2><p><strong>Problem</strong>: Prove that for a simple undirected graph $G$ with $n$ vertices, if $G$ contains no triangles, then $G$ has at most $\lfloor n^2&#x2F;4 \rfloor$ edges, i.e.:</p>
 <ul>
-<li>When $n$ is even, $G$ has at most $n^2/4$ edges;</li>
-<li>When $n$ is odd, $G$ has at most $(n^2-1)/4$ edges.</li>
+<li>When $n$ is even, $G$ has at most $n^2&#x2F;4$ edges;</li>
+<li>When $n$ is odd, $G$ has at most $(n^2-1)&#x2F;4$ edges.</li>
 </ul>
 <p><strong>Proof</strong>: Use mathematical induction on the number of vertices $n$ with step size 2.</p>
 <p><strong>Base cases</strong>:</p>
 <ul>
-<li>When $n = 1$, the number of edges is $0 = \lfloor 1^2/4 \rfloor$;</li>
-<li>When $n = 2$, the maximum number of edges is $1 = \lfloor 2^2/4 \rfloor$.</li>
+<li>When $n &#x3D; 1$, the number of edges is $0 &#x3D; \lfloor 1^2&#x2F;4 \rfloor$;</li>
+<li>When $n &#x3D; 2$, the maximum number of edges is $1 &#x3D; \lfloor 2^2&#x2F;4 \rfloor$.</li>
 </ul>
 <p><strong>Inductive step</strong>: Let $n \ge 3$, and assume the conclusion holds for all triangle-free graphs with $n - 2$ vertices.</p>
 <ul>
 <li>If $G$ has no edges, the conclusion holds trivially.</li>
-<li>If $G$ has at least one edge $uv$, since $G$ contains no triangles, $u$ and $v$ have no common neighbors, i.e., $N(u) \cap N(v) = \emptyset$. Therefore:</li>
+<li>If $G$ has at least one edge $uv$, since $G$ contains no triangles, $u$ and $v$ have no common neighbors, i.e., $N(u) \cap N(v) &#x3D; \emptyset$. Therefore:</li>
 </ul>
 <p>$$d(u) + d(v) \le n$$</p>
 <ul>
-<li>Remove vertices $u, v$ and all edges incident to them from $G$ to obtain the subgraph $G' = G - \lbrace u, v\rbrace $, which has $n - 2$ vertices and still contains no triangles. The number of edges removed is $d(u) + d(v) - 1 \le n - 1$ (the edge $uv$ was counted twice).</li>
-<li>By the induction hypothesis, $|E(G')| \le \lfloor (n - 2)^2 / 4 \rfloor$, so:</li>
+<li>Remove vertices $u, v$ and all edges incident to them from $G$ to obtain the subgraph $G’ &#x3D; G - \lbrace u, v\rbrace $, which has $n - 2$ vertices and still contains no triangles. The number of edges removed is $d(u) + d(v) - 1 \le n - 1$ (the edge $uv$ was counted twice).</li>
+<li>By the induction hypothesis, $|E(G’)| \le \lfloor (n - 2)^2 &#x2F; 4 \rfloor$, so:</li>
 </ul>
-<p>$$|E(G)| \le \left\lfloor \frac{(n - 2)^2}{4} \right\rfloor + (n - 1) = \left\lfloor \frac{n^2 - 4n + 4 + 4n - 4}{4} \right\rfloor = \left\lfloor \frac{n^2}{4} \right\rfloor$$</p>
-<p>Equality is achieved when $G$ is the complete bipartite graph $K_{\lfloor n/2 \rfloor, \lceil n/2 \rceil}$. $\square$</p>
-<h2 id="Question-2-Counting-Spanning-Trees">Question 2 (Counting Spanning Trees)</h2>
-<p><strong>Problem</strong>:</p>
+<p>$$|E(G)| \le \left\lfloor \frac{(n - 2)^2}{4} \right\rfloor + (n - 1) &#x3D; \left\lfloor \frac{n^2 - 4n + 4 + 4n - 4}{4} \right\rfloor &#x3D; \left\lfloor \frac{n^2}{4} \right\rfloor$$</p>
+<p>Equality is achieved when $G$ is the complete bipartite graph $K_{\lfloor n&#x2F;2 \rfloor, \lceil n&#x2F;2 \rceil}$. $\square$</p>
+<h2 id="Question-2-Counting-Spanning-Trees"><a href="#Question-2-Counting-Spanning-Trees" class="headerlink" title="Question 2 (Counting Spanning Trees)"></a>Question 2 (Counting Spanning Trees)</h2><p><strong>Problem</strong>:</p>
 <ol>
 <li>How many spanning trees does the complete graph $K_n$ have in total? (Just write the answer; no need to show the reasoning.)</li>
 <li>Remove an edge $e$ from $K_n$ to obtain $K_n - e$. How many spanning trees does $K_n - e$ have?</li>
 </ol>
 <p><strong>Solution</strong>:</p>
 <ol>
-<li>By Cayley's formula, the number of spanning trees of $K_n$ is:</li>
+<li>By Cayley’s formula, the number of spanning trees of $K_n$ is:</li>
 </ol>
 <p>$$n^{n-2} \quad (n \ge 2)$$</p>
 <ol start="2">
@@ -703,112 +687,100 @@
 </ol>
 <ul>
 <li>$K_n$ has $n^{n-2}$ spanning trees in total, and each spanning tree has exactly $n - 1$ edges, so the total number of edge occurrences across all spanning trees is $(n - 1)n^{n-2}$.</li>
-<li>$K_n$ has $\binom{n}{2} = \frac{n(n - 1)}{2}$ edges. By the symmetry of the complete graph, each edge appears in the same number of spanning trees; thus the number of spanning trees containing edge $e$ is:</li>
+<li>$K_n$ has $\binom{n}{2} &#x3D; \frac{n(n - 1)}{2}$ edges. By the symmetry of the complete graph, each edge appears in the same number of spanning trees; thus the number of spanning trees containing edge $e$ is:</li>
 </ul>
-<p>$$\frac{(n - 1)n^{n-2}}{\binom{n}{2}} = \frac{(n - 1)n^{n-2}}{\frac{n(n - 1)}{2}} = 2n^{n-3}$$</p>
+<p>$$\frac{(n - 1)n^{n-2}}{\binom{n}{2}} &#x3D; \frac{(n - 1)n^{n-2}}{\frac{n(n - 1)}{2}} &#x3D; 2n^{n-3}$$</p>
 <ul>
 <li>After removing edge $e$, the spanning trees of $K_n - e$ are precisely the spanning trees of $K_n$ that do not contain edge $e$; their number is:</li>
 </ul>
-<p>$$n^{n-2} - 2n^{n-3} = (n - 2)n^{n-3} \quad (n \ge 2)$$</p>
-<h2 id="Question-3-Hall-s-Theorem-and-Perfect-Matchings">Question 3 (Hall's Theorem and Perfect Matchings)</h2>
-<p><strong>Problem</strong>:</p>
+<p>$$n^{n-2} - 2n^{n-3} &#x3D; (n - 2)n^{n-3} \quad (n \ge 2)$$</p>
+<h2 id="Question-3-Hall’s-Theorem-and-Perfect-Matchings"><a href="#Question-3-Hall’s-Theorem-and-Perfect-Matchings" class="headerlink" title="Question 3 (Hall’s Theorem and Perfect Matchings)"></a>Question 3 (Hall’s Theorem and Perfect Matchings)</h2><p><strong>Problem</strong>:</p>
 <ol>
-<li>Briefly state Hall's condition (Hall's marriage theorem).</li>
-<li>Let a bipartite graph $G = (A, B; E)$ satisfy $|A| = |B| = n$. If for every subset $S \subseteq A$ with $1 \le |S| \le \lceil n/2 \rceil - 1$ we have $|N(S)| &gt; |S|$, and for every subset $T \subseteq B$ with $1 \le |T| \le \lceil n/2 \rceil - 1$ we have $|N(T)| &gt; |T|$, prove that $G$ has a perfect matching. (When $n$ is even, $\lceil n/2 \rceil - 1 = n/2 - 1$.)</li>
+<li>Briefly state Hall’s condition (Hall’s marriage theorem).</li>
+<li>Let a bipartite graph $G &#x3D; (A, B; E)$ satisfy $|A| &#x3D; |B| &#x3D; n$. If for every subset $S \subseteq A$ with $1 \le |S| \le \lceil n&#x2F;2 \rceil - 1$ we have $|N(S)| &gt; |S|$, and for every subset $T \subseteq B$ with $1 \le |T| \le \lceil n&#x2F;2 \rceil - 1$ we have $|N(T)| &gt; |T|$, prove that $G$ has a perfect matching. (When $n$ is even, $\lceil n&#x2F;2 \rceil - 1 &#x3D; n&#x2F;2 - 1$.)</li>
 </ol>
 <blockquote>
-<p>Note: If the original problem stated $|S| \le n/2 - 1$, this is exactly $\lceil n/2 \rceil - 1$ when $n$ is even; when $n$ is odd, one must take $\lfloor (n - 1)/2 \rfloor = \lceil n/2 \rceil - 1$ for the result to hold for all $n$ (otherwise, when $n = 5$, a counterexample can be obtained from the disjoint union of $K_{3,2}$ and $K_{2,3}$ (with 5 vertices on each side)).</p>
+<p>Note: If the original problem stated $|S| \le n&#x2F;2 - 1$, this is exactly $\lceil n&#x2F;2 \rceil - 1$ when $n$ is even; when $n$ is odd, one must take $\lfloor (n - 1)&#x2F;2 \rfloor &#x3D; \lceil n&#x2F;2 \rceil - 1$ for the result to hold for all $n$ (otherwise, when $n &#x3D; 5$, a counterexample can be obtained from the disjoint union of $K_{3,2}$ and $K_{2,3}$ (with 5 vertices on each side)).</p>
 </blockquote>
 <p><strong>Solution</strong>:</p>
 <ol>
-<li>
-<p><strong>Hall's Theorem</strong>: Let $G = (A, B; E)$ be a bipartite graph. Then $G$ has a matching that covers $A$ if and only if, for every subset $S \subseteq A$, we have $|N(S)| \ge |S|$ (where $N(S)$ denotes the set of neighbors of $S$ in $B$). When $|A| = |B|$, a matching that covers $A$ is precisely a perfect matching.</p>
+<li><p><strong>Hall’s Theorem</strong>: Let $G &#x3D; (A, B; E)$ be a bipartite graph. Then $G$ has a matching that covers $A$ if and only if, for every subset $S \subseteq A$, we have $|N(S)| \ge |S|$ (where $N(S)$ denotes the set of neighbors of $S$ in $B$). When $|A| &#x3D; |B|$, a matching that covers $A$ is precisely a perfect matching.</p>
 </li>
-<li>
-<p><strong>Proof</strong>: Let $k = \lceil n/2 \rceil - 1 = \lfloor (n - 1)/2 \rfloor$. We only need to verify that Hall's condition $|N(S)| \ge |S|$ holds for every non-empty $S \subseteq A$:</p>
+<li><p><strong>Proof</strong>: Let $k &#x3D; \lceil n&#x2F;2 \rceil - 1 &#x3D; \lfloor (n - 1)&#x2F;2 \rfloor$. We only need to verify that Hall’s condition $|N(S)| \ge |S|$ holds for every non-empty $S \subseteq A$:</p>
 </li>
 </ol>
 <ul>
 <li><strong>Case 1 ($1 \le |S| \le k$)</strong>: By the given condition, $|N(S)| &gt; |S|$, so $|N(S)| \ge |S|$ holds.</li>
-<li><strong>Case 2 ($|S| = k + 1 = \lceil n/2 \rceil$)</strong>: Take any proper subset $S' \subset S$ such that $|S'| = k$. By the given condition:</li>
+<li><strong>Case 2 ($|S| &#x3D; k + 1 &#x3D; \lceil n&#x2F;2 \rceil$)</strong>: Take any proper subset $S’ \subset S$ such that $|S’| &#x3D; k$. By the given condition:</li>
 </ul>
-<p>$$|N(S)| \ge |N(S')| \ge |S'| + 1 = k + 1 = |S|$$</p>
+<p>$$|N(S)| \ge |N(S’)| \ge |S’| + 1 &#x3D; k + 1 &#x3D; |S|$$</p>
 <ul>
-<li><strong>Case 3 ($k + 2 \le |S| \le n - 1$)</strong>: Use proof by contradiction. Suppose $|N(S)| \le |S| - 1$, and let $m = n - |S|$.
-<ul>
-<li>Since $|S| \ge \lceil n/2 \rceil + 1$, we have:</li>
+<li><strong>Case 3 ($k + 2 \le |S| \le n - 1$)</strong>: Use proof by contradiction. Suppose $|N(S)| \le |S| - 1$, and let $m &#x3D; n - |S|$.<ul>
+<li>Since $|S| \ge \lceil n&#x2F;2 \rceil + 1$, we have:</li>
 </ul>
 </li>
 </ul>
-<p>$$1 \le m = n - |S| \le n - \lceil n/2 \rceil - 1 = \lfloor n/2 \rfloor - 1 \le k$$</p>
+<p>$$1 \le m &#x3D; n - |S| \le n - \lceil n&#x2F;2 \rceil - 1 &#x3D; \lfloor n&#x2F;2 \rfloor - 1 \le k$$</p>
 <ul>
-<li>On the other hand, $|B \setminus N(S)| = n - |N(S)| \ge n - |S| + 1 = m + 1 &gt; m$.</li>
-<li>Thus, we can choose any subset $T \subseteq B \setminus N(S)$ with $|T| = m$. Since $1 \le |T| \le k$, the given condition implies $|N(T)| &gt; |T| = m$.</li>
-<li>But $T \subseteq B \setminus N(S)$ means $T$ has no edges to $S$, so $N(T) \subseteq A \setminus S$, hence $|N(T)| \le |A \setminus S| = n - |S| = m$, which is a contradiction! Therefore, we must have $|N(S)| \ge |S|$.</li>
-<li><strong>Case 4 ($|S| = n$, i.e., $S = A$)</strong>: For any $b \in B$, take $T = \lbrace b\rbrace $ (so $|T| = 1 \le k$). By the given condition, $|N(\lbrace b\rbrace )| &gt; 1$, so each $b \in B$ is adjacent to at least one vertex in $A$; hence $N(A) = B$ and $|N(A)| = n = |A|$.</li>
+<li>On the other hand, $|B \setminus N(S)| &#x3D; n - |N(S)| \ge n - |S| + 1 &#x3D; m + 1 &gt; m$.</li>
+<li>Thus, we can choose any subset $T \subseteq B \setminus N(S)$ with $|T| &#x3D; m$. Since $1 \le |T| \le k$, the given condition implies $|N(T)| &gt; |T| &#x3D; m$.</li>
+<li>But $T \subseteq B \setminus N(S)$ means $T$ has no edges to $S$, so $N(T) \subseteq A \setminus S$, hence $|N(T)| \le |A \setminus S| &#x3D; n - |S| &#x3D; m$, which is a contradiction! Therefore, we must have $|N(S)| \ge |S|$.</li>
+<li><strong>Case 4 ($|S| &#x3D; n$, i.e., $S &#x3D; A$)</strong>: For any $b \in B$, take $T &#x3D; \lbrace b\rbrace $ (so $|T| &#x3D; 1 \le k$). By the given condition, $|N(\lbrace b\rbrace )| &gt; 1$, so each $b \in B$ is adjacent to at least one vertex in $A$; hence $N(A) &#x3D; B$ and $|N(A)| &#x3D; n &#x3D; |A|$.</li>
 </ul>
-<p>In summary, $|N(S)| \ge |S|$ holds for all $S \subseteq A$; by Hall's Theorem, $G$ has a perfect matching. $\square$</p>
-<h2 id="Question-4-Bounds-on-Multicolored-Ramsey-Numbers">Question 4 (Bounds on Multicolored Ramsey Numbers)</h2>
-<p><strong>Problem</strong>: Let $R_r(3) = R(\underbrace{3, 3, \dots, 3}_{r})$ denote the smallest positive integer $N$ such that, for any $r$-coloring of the edges of the complete graph $K_N$, there must exist a monochromatic triangle. Prove that:</p>
+<p>In summary, $|N(S)| \ge |S|$ holds for all $S \subseteq A$; by Hall’s Theorem, $G$ has a perfect matching. $\square$</p>
+<h2 id="Question-4-Bounds-on-Multicolored-Ramsey-Numbers"><a href="#Question-4-Bounds-on-Multicolored-Ramsey-Numbers" class="headerlink" title="Question 4 (Bounds on Multicolored Ramsey Numbers)"></a>Question 4 (Bounds on Multicolored Ramsey Numbers)</h2><p><strong>Problem</strong>: Let $R_r(3) &#x3D; R(\underbrace{3, 3, \dots, 3}_{r})$ denote the smallest positive integer $N$ such that, for any $r$-coloring of the edges of the complete graph $K_N$, there must exist a monochromatic triangle. Prove that:</p>
 <p>$$2^r &lt; R_r(3) \le 3 \cdot r!$$</p>
 <p><strong>Proof</strong>:</p>
-<h3 id="1-Proof-of-the-lower-bound-2-r-R-r-3-i-e-R-r-3-ge-2-r-1">1. Proof of the lower bound: $2^r &lt; R_r(3)$ (i.e., $R_r(3) \ge 2^r + 1$)</h3>
-<p>Construct an $r$-edge-coloring of $K_{2^r}$ that contains no monochromatic triangle:</p>
+<h3 id="1-Proof-of-the-lower-bound-2-r-R-r-3-i-e-R-r-3-ge-2-r-1"><a href="#1-Proof-of-the-lower-bound-2-r-R-r-3-i-e-R-r-3-ge-2-r-1" class="headerlink" title="1. Proof of the lower bound: $2^r &lt; R_r(3)$ (i.e., $R_r(3) \ge 2^r + 1$)"></a>1. Proof of the lower bound: $2^r &lt; R_r(3)$ (i.e., $R_r(3) \ge 2^r + 1$)</h3><p>Construct an $r$-edge-coloring of $K_{2^r}$ that contains no monochromatic triangle:</p>
 <ul>
 <li>Associate the $2^r$ vertices of $K_{2^r}$ bijectively with all binary strings of length $r$, $\lbrace 0, 1\rbrace ^r$.</li>
 <li>For any two distinct vertices $u, v$, their corresponding binary strings differ in at least one position; color the edge $uv$ with the index $i \in \lbrace 1, 2, \dots, r\rbrace $ of their first differing bit.</li>
 <li>If there were a monochromatic triangle $u, v, w$ of color $i$, then $u, v, w$ would all have distinct values in the $i$-th position; but the $i$-th position only takes the values $0$ and $1$, so by the pigeonhole principle this is impossible.</li>
 </ul>
 <p>Thus, $K_{2^r}$ admits an $r$-edge-coloring with no monochromatic triangle, so $R_r(3) &gt; 2^r$.</p>
-<h3 id="2-Proof-of-the-upper-bound-R-r-3-le-3-cdot-r">2. Proof of the upper bound: $R_r(3) \le 3 \cdot r!$</h3>
-<p>Let $f(r) = R_r(3)$.</p>
+<h3 id="2-Proof-of-the-upper-bound-R-r-3-le-3-cdot-r"><a href="#2-Proof-of-the-upper-bound-R-r-3-le-3-cdot-r" class="headerlink" title="2. Proof of the upper bound: $R_r(3) \le 3 \cdot r!$"></a>2. Proof of the upper bound: $R_r(3) \le 3 \cdot r!$</h3><p>Let $f(r) &#x3D; R_r(3)$.</p>
 <p><strong>Step 1 (Recurrence inequality)</strong>: Prove that for $r \ge 2$, we have $f(r) \le r(f(r - 1) - 1) + 2$.</p>
 <ul>
-<li>Let $N = r(f(r - 1) - 1) + 2$, and consider any $r$-edge-coloring of $K_N$.</li>
-<li>Pick a vertex $v$; it is incident to $N - 1 = r(f(r - 1) - 1) + 1$ edges. By the pigeonhole principle, at least one color (say color $r$) is used on at least $f(r - 1)$ of these edges. Let the vertices at the other end of these edges form the set $U$ (so $|U| = f(r - 1)$).</li>
+<li>Let $N &#x3D; r(f(r - 1) - 1) + 2$, and consider any $r$-edge-coloring of $K_N$.</li>
+<li>Pick a vertex $v$; it is incident to $N - 1 &#x3D; r(f(r - 1) - 1) + 1$ edges. By the pigeonhole principle, at least one color (say color $r$) is used on at least $f(r - 1)$ of these edges. Let the vertices at the other end of these edges form the set $U$ (so $|U| &#x3D; f(r - 1)$).</li>
 <li>If there is an edge $uw$ of color $r$ inside $U$, then $v, u, w$ form a monochromatic triangle of color $r$;</li>
 <li>Otherwise, all edges inside $U$ use only the remaining $r - 1$ colors, and by the definition of $f(r - 1)$, $U$ must contain a monochromatic triangle.</li>
-<li>Hence $f(r) \le r(f(r - 1) - 1) + 2 = r \cdot f(r - 1) - r + 2$.</li>
+<li>Hence $f(r) \le r(f(r - 1) - 1) + 2 &#x3D; r \cdot f(r - 1) - r + 2$.</li>
 </ul>
 <p><strong>Step 2 (Mathematical induction)</strong>:</p>
 <ul>
-<li>When $r = 1$, $f(1) = 3 \le 3 \cdot 1! = 3$, so the base case holds.</li>
+<li>When $r &#x3D; 1$, $f(1) &#x3D; 3 \le 3 \cdot 1! &#x3D; 3$, so the base case holds.</li>
 <li>Assume $r \ge 2$ and $f(r - 1) \le 3(r - 1)!$. Then:</li>
 </ul>
-<p>$$f(r) \le r \cdot f(r - 1) - r + 2 \le 3r(r - 1)! - (r - 2) = 3 \cdot r! - (r - 2) \le 3 \cdot r!$$</p>
+<p>$$f(r) \le r \cdot f(r - 1) - r + 2 \le 3r(r - 1)! - (r - 2) &#x3D; 3 \cdot r! - (r - 2) \le 3 \cdot r!$$</p>
 <p>In summary, $2^r &lt; R_r(3) \le 3 \cdot r!$. $\square$</p>
-<h2 id="Question-5-Planar-Graphs-and-the-Five-Color-Theorem">Question 5 (Planar Graphs and the Five-Color Theorem)</h2>
-<p><strong>Problem</strong>:</p>
+<h2 id="Question-5-Planar-Graphs-and-the-Five-Color-Theorem"><a href="#Question-5-Planar-Graphs-and-the-Five-Color-Theorem" class="headerlink" title="Question 5 (Planar Graphs and the Five-Color Theorem)"></a>Question 5 (Planar Graphs and the Five-Color Theorem)</h2><p><strong>Problem</strong>:</p>
 <ol>
 <li>Prove that for any simple planar graph $G$, its minimum degree $\delta(G) \le 5$.</li>
 <li>Prove the five-color theorem: Every simple planar graph admits a proper 5-vertex-coloring, i.e., $\chi(G) \le 5$.</li>
 </ol>
 <p><strong>Proof</strong>:</p>
-<h3 id="1-Proof-that-delta-G-le-5">1. Proof that $\delta(G) \le 5$</h3>
-<p>Let $G$ have $n$ vertices and $m$ edges.</p>
+<h3 id="1-Proof-that-delta-G-le-5"><a href="#1-Proof-that-delta-G-le-5" class="headerlink" title="1. Proof that $\delta(G) \le 5$"></a>1. Proof that $\delta(G) \le 5$</h3><p>Let $G$ have $n$ vertices and $m$ edges.</p>
 <ul>
 <li>If $n \le 2$, clearly $\delta(G) \le n - 1 \le 1 \le 5$.</li>
-<li>If $n \ge 3$, by a corollary of Euler's formula for planar graphs, simple planar graphs satisfy $m \le 3n - 6$ (this can also be derived by applying Euler's formula $n_i - m_i + f_i = 2$ and $2m_i \ge 3f_i$ to each connected component, then summing over all components to get the total number of edges $m \le 3n - 6$).</li>
+<li>If $n \ge 3$, by a corollary of Euler’s formula for planar graphs, simple planar graphs satisfy $m \le 3n - 6$ (this can also be derived by applying Euler’s formula $n_i - m_i + f_i &#x3D; 2$ and $2m_i \ge 3f_i$ to each connected component, then summing over all components to get the total number of edges $m \le 3n - 6$).</li>
 <li>By the handshake lemma:</li>
 </ul>
-<p>$$\sum_{v \in V(G)} d(v) = 2m \le 6n - 12 &lt; 6n$$</p>
+<p>$$\sum_{v \in V(G)} d(v) &#x3D; 2m \le 6n - 12 &lt; 6n$$</p>
 <ul>
-<li>Therefore, the average degree $\bar{d}(G) = \frac{2m}{n} &lt; 6$, so there must exist a vertex $v$ with $d(v) \le 5$, i.e., $\delta(G) \le 5$. $\square$</li>
+<li>Therefore, the average degree $\bar{d}(G) &#x3D; \frac{2m}{n} &lt; 6$, so there must exist a vertex $v$ with $d(v) \le 5$, i.e., $\delta(G) \le 5$. $\square$</li>
 </ul>
-<h3 id="2-Proof-of-the-five-color-theorem-chi-G-le-5">2. Proof of the five-color theorem ($\chi(G) \le 5$)</h3>
-<p>Use mathematical induction on the number of vertices $n$.</p>
+<h3 id="2-Proof-of-the-five-color-theorem-chi-G-le-5"><a href="#2-Proof-of-the-five-color-theorem-chi-G-le-5" class="headerlink" title="2. Proof of the five-color theorem ($\chi(G) \le 5$)"></a>2. Proof of the five-color theorem ($\chi(G) \le 5$)</h3><p>Use mathematical induction on the number of vertices $n$.</p>
 <ul>
 <li><strong>Base case</strong>: When $n \le 5$, simply assign a different color to each vertex; the conclusion holds.</li>
-<li><strong>Inductive step</strong>: Let $n \ge 6$, and assume that every simple planar graph with $n - 1$ vertices is 5-colorable.
-<ul>
+<li><strong>Inductive step</strong>: Let $n \ge 6$, and assume that every simple planar graph with $n - 1$ vertices is 5-colorable.<ul>
 <li>Fix a planar embedding of $G$. By Part 1, there exists a vertex $v \in V(G)$ with $d(v) \le 5$.</li>
 <li>By the induction hypothesis, $G - v$ has a proper 5-coloring $c$ (with color set $\lbrace 1, 2, 3, 4, 5\rbrace $).</li>
 <li><strong>Case 1</strong>: If all neighbors of $v$ use at most 4 colors in total (including the case where $d(v) \le 4$), then assign the unused color to $v$ to obtain a 5-coloring of $G$.</li>
-<li><strong>Case 2</strong>: If $d(v) = 5$, and its 5 neighbors, in clockwise order, are $v_1, v_2, v_3, v_4, v_5$, with colors $1, 2, 3, 4, 5$ respectively.
-<ul>
+<li><strong>Case 2</strong>: If $d(v) &#x3D; 5$, and its 5 neighbors, in clockwise order, are $v_1, v_2, v_3, v_4, v_5$, with colors $1, 2, 3, 4, 5$ respectively.<ul>
 <li>Consider the subgraph $H_{1,3}$ of $G - v$ induced by all vertices colored 1 or 3.</li>
 <li><strong>Subcase 2a</strong>: If $v_1$ and $v_3$ are not in the same connected component of $H_{1,3}$, then swap the colors 1 and 3 on all vertices in the connected component containing $v_1$ (Kempe chain recoloring). After the swap, this remains a valid 5-coloring of $G - v$, and $v_1$ now has color 3, so color 1 is no longer used by any neighbor of $v$; thus assign color 1 to $v$ to obtain a 5-coloring of $G$.</li>
-<li><strong>Subcase 2b</strong>: If $v_1$ and $v_3$ are in the same connected component of $H_{1,3}$, then there exists a path $P$ alternating between colors 1 and 3 that connects $v_1$ and $v_3$. The path $P$ together with the edges $vv_1$ and $vv_3$ forms a simple closed curve $C$. Since $v_1, v_2, v_3, v_4, v_5$ are arranged in clockwise order, by Jordan's curve theorem, $v_2$ and $v_4$ lie on opposite sides of $C$ (one inside, one outside).</li>
+<li><strong>Subcase 2b</strong>: If $v_1$ and $v_3$ are in the same connected component of $H_{1,3}$, then there exists a path $P$ alternating between colors 1 and 3 that connects $v_1$ and $v_3$. The path $P$ together with the edges $vv_1$ and $vv_3$ forms a simple closed curve $C$. Since $v_1, v_2, v_3, v_4, v_5$ are arranged in clockwise order, by Jordan’s curve theorem, $v_2$ and $v_4$ lie on opposite sides of $C$ (one inside, one outside).</li>
 <li>Now consider the subgraph $H_{2,4}$ of $G - v$ induced by all vertices colored 2 or 4. Any path alternating between colors 2 and 4 that connects $v_2$ and $v_4$ must cross the closed curve $C$, but all vertices on $C$ except $v$ are colored 1 or 3; by planarity, such a path cannot intersect $C$, so $v_2$ and $v_4$ cannot be in the same connected component of $H_{2,4}$.</li>
 <li>Therefore, swap colors 2 and 4 on the connected component of $H_{2,4}$ containing $v_2$, so that $v_2$ gets color 4 and color 2 becomes available for $v$; this yields a proper 5-coloring of $G$. $\square$</li>
 </ul>
@@ -928,6 +900,49 @@
         </h5>
     </div>
     
+        <div class="col-lg-6">
+    <div class="trm-blog-card trm-scroll-animation">
+        <a href="/2026/12/30/2026/20261230%20%E5%9B%BE%E4%B8%8E%E7%BD%91%E7%BB%9CCh1-4/" class="trm-cover-frame trm-anima-link">
+            
+            
+                
+
+
+  <img alt="cover" class="no-fancybox" src="/images/notes/%E5%9B%BE%E4%B8%8E%E7%BD%91%E7%BB%9C.png">
+
+
+            
+        </a>
+        
+        <div class="trm-card-descr">
+            <div class="trm-label trm-category trm-mb-20">
+                <a href=" /categories/%E7%9F%A5%E8%AF%86%E6%95%B4%E7%90%86/">
+                    <span class="i18n-zh">知识整理</span><span class="i18n-en">Knowledge</span>
+                </a>
+            </div>
+            <h5>
+                <a href="/2026/12/30/2026/20261230%20%E5%9B%BE%E4%B8%8E%E7%BD%91%E7%BB%9CCh1-4/" class="trm-anima-link">
+                    
+                        <span class="i18n-zh">图与网络 Ch1–4 完整整理</span><span class="i18n-en">Complete Compilation of Graphs and Networks Ch1–4</span>
+                    
+                </a>
+            </h5>
+            <div class="trm-divider trm-mb-20 trm-mt-20"></div>
+            <ul class="trm-card-data trm-label">
+                <li>26/12/30</li>
+                <li>01:47</li>
+                
+                    <li>64</li>
+                
+                
+                    <li>1</li>
+                
+            </ul>
+        </div>
+    </div>
+</div>
+
+    
     
         <div class="col-lg-6">
     <div class="trm-blog-card trm-scroll-animation">
@@ -961,10 +976,10 @@
                 <li>26/01/13</li>
                 <li>12:37</li>
                 
-                    <li>5.5k</li>
+                    <li>5.7k</li>
                 
                 
-                    <li>24</li>
+                    <li>25</li>
                 
             </ul>
         </div>
