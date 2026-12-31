@@ -4759,3 +4759,20 @@ html.dark .trm-stack-card,
     max-height: 72px;
   }
 }
+/*
+ * Desktop layout is locked to a 1140px Bootstrap container, so large
+ * screens leave wide empty gutters. Scale the whole UI with viewport
+ * width; keep a modest side margin and cap the zoom so type stays readable.
+ */
+@media (min-width: 1201px) {
+  html {
+    --desktop-ui-scale: clamp(1, calc((100vw - 96px) / 1240px), 1.9);
+    zoom: var(--desktop-ui-scale);
+    overflow-x: hidden;
+  }
+  body {
+    /* zoom enlarges the painted page; shrink layout first so it still fits. */
+    width: calc(100vw / var(--desktop-ui-scale));
+    height: calc(100vh / var(--desktop-ui-scale));
+  }
+}
